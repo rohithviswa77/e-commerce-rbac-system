@@ -1,0 +1,227 @@
+/* src/pages/Shop.css */
+
+.shop-page-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header fix for Visibility & Alignment */
+.shop-main-header h1 {
+  color: var(--text-main) !important;
+  font-weight: 300;
+  text-align: center;
+  letter-spacing: 6px;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+  font-size: 3rem;
+}
+
+/* Main Layout: Sidebar on Left, Products on Right */
+.shop-layout {
+  display: flex;
+  gap: 50px;
+  align-items: flex-start;
+}
+
+/* --- SIDEBAR STYLING --- */
+.shop-sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 120px;
+}
+
+.sidebar-section {
+  margin-bottom: 40px;
+}
+
+.sidebar-section h3 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--color-light-gray);
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--color-mid-slate);
+  padding-bottom: 10px;
+}
+
+.filter-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filter-list button {
+  background: none;
+  border: none;
+  color: var(--text-main);
+  text-align: left;
+  font-size: 1rem;
+  padding: 5px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  opacity: 0.7;
+}
+
+.filter-list button:hover {
+  opacity: 1;
+  padding-left: 5px;
+}
+
+.filter-list button.active {
+  opacity: 1;
+  font-weight: 700;
+  color: var(--color-white);
+  border-left: 2px solid var(--color-white);
+  padding-left: 15px;
+}
+
+/* --- PRODUCT GRID --- */
+.product-display {
+  flex-grow: 1;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+/* Product Card */
+.product-card {
+  background: var(--bg-card);
+  border-radius: 4px;
+  overflow: hidden;
+  height: 100%;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+}
+
+.product-image {
+  width: 100%;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  background-color: var(--color-off-white);
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Content Area */
+.product-info {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Pushes content to fill the card */
+}
+
+.info-top {
+  margin-bottom: 10px;
+}
+
+.product-info h4 {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #000000 !important;
+}
+
+.product-meta {
+  font-size: 0.8rem;
+  color: var(--color-mid-slate);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.product-price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #263238 !important;
+}
+
+/* Footer: Pinned to bottom via margin-top: auto */
+.info-bottom {
+  margin-top: auto; 
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  /* Ensures cards with and without size selectors have balanced heights */
+  min-height: 90px; 
+  justify-content: flex-end;
+}
+
+.size-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #263238;
+  margin-bottom: 2px;
+}
+
+.product-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.product-actions select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--color-light-gray);
+  border-radius: 4px;
+  background: var(--color-white);
+  color: var(--text-inverse);
+  cursor: pointer;
+}
+
+.add-to-cart-btn {
+  background-color: var(--color-dark-slate);
+  color: var(--color-white) !important;
+  border: none;
+  padding: 12px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+  background-color: var(--color-mid-slate);
+  letter-spacing: 2px;
+}
+
+/* Empty State */
+.no-products {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 100px 0;
+  color: var(--color-light-gray);
+  font-size: 1.2rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .shop-layout {
+    flex-direction: column;
+  }
+  .shop-sidebar {
+    width: 100%;
+    position: static;
+  }
+  .filter-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,149 @@
+/* MyOrders.css - High Contrast Fix */
+
+.orders-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  color: #ffffff; /* Page title color */
+}
+
+.orders-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+}
+
+/* The Main Order Card */
+.order-card {
+  background: #ffffff; /* Pure white background */
+  border-radius: 12px;
+  margin-bottom: 30px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+}
+
+/* Header Fix: Making labels visible on white background */
+.order-header {
+  background: #f1f4f8; 
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.order-id {
+  font-weight: bold;
+  color: #2c3e50 !important; /* Force dark color for visibility */
+}
+
+.order-date {
+  color: #7f8c8d !important; /* Force gray color */
+  font-size: 0.9rem;
+}
+
+/* Status Badge - Matching your Admin Panel options */
+.status-badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.status-pending { background: #f1c40f; color: #000; }
+.status-delivered { background: #2ecc71; color: #fff; }
+.status-shipped { background: #3498db; color: #fff; }
+.status-returned { background: #95a5a6; color: #fff; }
+.status-return-requested { background: #e67e22; color: #fff; }
+
+/* Body Fix: Product names must be dark for white background */
+.order-body {
+  padding: 25px;
+  background: #ffffff;
+}
+
+.item-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.item-details strong {
+  display: block;
+  color: #1a1a1a; /* Dark black for product title */
+  font-size: 1.1rem;
+}
+
+.item-meta {
+  color: #666; /* Gray for size details */
+  font-size: 0.85rem;
+}
+
+.item-price {
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+/* Footer Fix: Contrast for Total Amount and Buttons */
+.order-footer {
+  padding: 20px;
+  background: #f1f4f9; /* Dark background footer */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.total-label {
+  color: #bdc3c7; /* Light gray label on dark background */
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.total-price {
+  margin: 0;
+  color: #ffffff; /* White price on dark footer */
+  font-size: 1.6rem;
+}
+
+/* Action Buttons */
+.order-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-cancel {
+  background: transparent;
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-cancel:hover {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.btn-return {
+  background: #f1c40f; /* Yellow matching the pending badge */
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-return:hover {
+  background: #d4ac0d;
+}
+
+.status-note {
+  color: #bdc3c7;
+  font-style: italic;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,144 @@
+/* src/pages/cart.css */
+
+.cart-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  color: #263238; /* Dark Slate from your palette */
+}
+
+.cart-page h1 {
+  border-bottom: 2px solid #B0BEC5; /* Light Gray-Blue */
+  padding-bottom: 15px;
+  margin-bottom: 30px;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+/* Individual Cart Item Row */
+.cart-item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #F7F7F7;
+}
+
+.cart-item-info strong {
+  font-size: 1.1rem;
+  display: block;
+  color: aliceblue;
+}
+
+.cart-item-info span {
+  color: #455A64; /* Mid-tone Gray */
+  font-size: 0.9rem;
+}
+
+/* Remove Button */
+.remove-btn {
+  background: none;
+  border: 1px solid #B0BEC5;
+  color: #455A64;
+  padding: 5px 12px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.remove-btn:hover {
+  background: #F7F7F7;
+  border-color: #263238;
+}
+
+/* Total Section */
+.total-section {
+  text-align: right;
+  margin: 30px 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Shipping Form Container */
+.shipping-container {
+  background-color: #F7F7F7;
+  padding: 30px;
+  border-radius: 8px;
+  margin-top: 40px;
+}
+
+.shipping-container h4 {
+  margin-bottom: 20px;
+  color: #263238;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+}
+
+/* Grid Layout for Form Fields */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two columns */
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full-width {
+  grid-column: span 2;
+}
+
+.form-group label {
+  font-size: 0.8rem;
+  margin-bottom: 5px;
+  color: #455A64;
+  font-weight: 600;
+}
+
+.form-group input, 
+.form-group select {
+  padding: 12px;
+  border: 1px solid #B0BEC5;
+  border-radius: 4px;
+  background: white;
+  color: #263238;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #455A64;
+  box-shadow: 0 0 5px rgba(176, 190, 197, 0.5);
+}
+
+/* Final Checkout Button */
+.checkout-btn {
+  width: 100%;
+  padding: 18px;
+  margin-top: 30px;
+  background-color: #263238; /* Dark Slate Primary */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.checkout-btn:hover {
+  background-color: #455A64;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(38, 50, 56, 0.2);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-group.full-width {
+    grid-column: span 1;
+  }
+}

@@ -1,0 +1,61 @@
+:root {
+  /* Softer Palette */
+  --color-white: #FFFFFF;
+  --color-off-white: #F7F7F7; /* Use this for "Lite" elements */
+  --color-light-gray: #B0BEC5;
+  --color-mid-slate: #455A64;
+  --color-dark-slate: #263238; 
+  
+  /* Functional Assignments - Changed from pure white to off-white */
+  --bg-global: var(--color-dark-slate);
+  --bg-card: var(--color-off-white);      /* Cards are now "Lite" */
+  --text-main: var(--color-off-white);    /* Text is softer white */
+  --text-inverse: var(--color-dark-slate);
+  --text-muted: var(--color-light-gray);
+  --active-highlight: var(--color-off-white); /* Sidebar active tab color */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-global);
+  color: var(--text-main);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* --- Global Typography --- */
+h1, h2, h3, h4, p, span, label {
+  color: var(--text-main); 
+}
+
+/* --- Layout Wrapper --- */
+
+
+/* --- Card & Input Visibility --- */
+/* These now use the softer --bg-card (off-white) */
+.auth-card, .admin-card, .stat-card, .user-table-section, .order-card {
+  background-color: var(--bg-card) !important;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Force dark text inside light containers for readability */
+.auth-card *, .admin-card *, .stat-card *, .user-table-section *, .order-card * {
+  color: var(--text-inverse) !important;
+}
+
+input, select, textarea {
+  background-color: var(--color-white) !important;
+  color: var(--text-inverse) !important;
+  border: 1px solid var(--color-light-gray) !important;
+  padding: 12px;
+  border-radius: 4px;
+  width: 100%;
+}
